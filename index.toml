@@ -1757,6 +1757,14 @@ file = "config/sable_player_ragdoll-server.toml"
 hash = "dc1a79bff838ac838f9905f5f85301cf70ed75507be6458e99890e105d04c511"
 
 [[files]]
+file = "config/sereneseasons/fertility.toml"
+hash = "c7b1158fe415cf39b5a76709e3dc74a0c928af67b6eadda78b95311ec4565434"
+
+[[files]]
+file = "config/sereneseasons/seasons.toml"
+hash = "01951ccd78cd31b68a7a180f1688a2b4cc3cda6c48397db9807247c67cd2a36a"
+
+[[files]]
 file = "config/serilum/collective.json"
 hash = "f41ad25ed0e7d6959ca361b5b837140f8ab178c39b65e6d32cd9359c1d663c5f"
 
