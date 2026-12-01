@@ -1026,7 +1026,7 @@ hash = "1cb346d6db87c29f0045535a00026553a59fbfaef54171b3da657f87fa15fb2d"
 
 [[files]]
 file = "config/originpacks/friend_races/data/friend_races/origins/origins/watermelon.json"
-hash = "3f95e27d1d19e91043a73ba354e68b1aa09186546338b0bef3fa6eafb316499c"
+hash = "ed5e5eab5e37fc4f0d08948740d49c2adc4fd2a3a62a3a405010b5c8e97c0ff6"
 
 [[files]]
 file = "config/originpacks/friend_races/data/friend_races/origins/powers/human_attunement.json"
@@ -1453,6 +1453,10 @@ file = "config/originpacks/friend_races/data/friend_races/origins/powers/waterme
 hash = "1ac8c0f9a47f12496aac8d0865740f3fd5a1fda4221c8edfc9012e0792cecdc6"
 
 [[files]]
+file = "config/originpacks/friend_races/data/friend_races/origins/powers/watermelon_melon_treats.json"
+hash = "b6174aa73c034e6a6a246041dc76b6c2531ec5a05c38fd327fda87a12e55af89"
+
+[[files]]
 file = "config/originpacks/friend_races/data/friend_races/origins/powers/watermelon_pantry.json"
 hash = "c2c5f7c5ea94ee5b254f79523061fee60610d6959177eda1bf5862cc81e0e045"
 
@@ -1551,6 +1555,10 @@ hash = "dbc27b6d0dc2de3bfa95c0caad53e7b72c41181cf895f43b9e24d8e62405222d"
 [[files]]
 file = "config/originpacks/friend_races/data/friend_races/tags/item/orca_raw_fish_bonus.json"
 hash = "54a592cf041e737ed503c686fb5618d2be8ce81e533fb028a069714a9c38847c"
+
+[[files]]
+file = "config/originpacks/friend_races/data/friend_races/tags/item/watermelon_sun_foods.json"
+hash = "c1c8ac6ac7b295b50676b64c38c483033c8abb88d4b04226d38700bef7bf52ee"
 
 [[files]]
 file = "config/originpacks/friend_races/data/minecraft/tags/entity_type/undead.json"
@@ -2547,6 +2555,11 @@ hash = "a95e377ae8ab495a5bd6b68e32bc178fe80afe43df1d64a48210a3383f24d5e5"
 metafile = true
 
 [[files]]
+file = "mods/create-propulsion-simulated.pw.toml"
+hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
+metafile = true
+
+[[files]]
 file = "mods/create-ultimate-factory.pw.toml"
 hash = "34d808989e71221b8e01a44bc8031f20af1c94981acb0cba4669e0e58be69629"
 metafile = true
@@ -3019,6 +3032,11 @@ metafile = true
 [[files]]
 file = "mods/polymorph.pw.toml"
 hash = "2e2af1cc71b69b26ae87bcb78d75fb0186d690ee1b85d8d4586eec112aa51b66"
+metafile = true
+
+[[files]]
+file = "mods/power-grid.pw.toml"
+hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
 
 [[files]]

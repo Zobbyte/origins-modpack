@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:action_on_event",
+  "event": "item_use_finish",
+  "item_condition": { "tag": "friend_races:watermelon_sun_foods" },
+  "entity_action": {
+    "type": "neoorigins:change_resource",
+    "resource": "friend_races:watermelon_sun",
+    "change": 15
+  },
+  "name": "Summer Treats",
+  "description": "Prepared melon foods (ice cream, jam, pastries, custard and more) restore 15 stored sunlight."
+}
