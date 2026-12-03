@@ -1,13 +1,13 @@
 name = "Create: Food"
-filename = "createfood-neoforge-1.21.1-3.2.0-javadoc.jar"
+filename = "createfood-neoforge-1.21.1-3.2.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4HnO3el1/versions/ZnfGS5tH/createfood-neoforge-1.21.1-3.2.0-javadoc.jar"
-hash-format = "sha512"
-hash = "283b664c8085183eed6489088f3caf312d41b3f19e03e7bad7878e7fb19c24f44f546860dc623a70ce7f38efbf9e9713c39e34e0eab2f859cdccbc860c723843"
+hash-format = "sha1"
+hash = "ccf03590bd01405b30a5098f5b84e4f480f6f6c3"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "4HnO3el1"
-version = "ZnfGS5tH"
+[update.curseforge]
+file-id = 9978409
+project-id = 959439
