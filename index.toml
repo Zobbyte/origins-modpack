@@ -2321,7 +2321,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "9aee12cd43dcf471f23d1dc7da556fbaadf3831fe6f699925a9d79915376b6a9"
+hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
 metafile = true
 
 [[files]]
@@ -2416,7 +2416,7 @@ metafile = true
 
 [[files]]
 file = "mods/colorwheel.pw.toml"
-hash = "eb7e71de54acb05420aa24ce7badf2aa340f9f1c8a5461220f22ff0100a0d991"
+hash = "eb1f240f00dd9e77107cbe0b675b57563c476328d26383fa1d3a5dc6e28f41c1"
 metafile = true
 
 [[files]]
@@ -2626,7 +2626,7 @@ metafile = true
 
 [[files]]
 file = "mods/distant-horizons.pw.toml"
-hash = "5c20ebada190a05de03ed8d11e0adfdc56ad71b481bbdaaa64c861e5ac2b1776"
+hash = "718e9d00e705cc733b61169bb49a815916cd8d7e21afc4560fc279f46a299982"
 metafile = true
 
 [[files]]
@@ -2676,7 +2676,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "82269fd7c1d622873161e50c5bc00d4ba85b15f698406559f2917a614c5cc136"
+hash = "322e373a2fefbe5c4e5f4b2883cf53a918a0416c99d37b15c3542d76ff4ea4e1"
 metafile = true
 
 [[files]]
@@ -2776,12 +2776,12 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-melodies.pw.toml"
-hash = "a4590053c98d1d4c704c0eb3e2f3fd6e6f85b0588ddeb4bdc379ab57be4e6bc3"
+hash = "fdb58f3d66b48e61848a07595016990c8c4318340c1fa2bb44d0d68981f20d4d"
 metafile = true
 
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
-hash = "2c0efc028e77f795d532bf452b22c613ce8506954f650cd0cb3a6bd7cda90797"
+hash = "b60ac6a1cb0b712664cce92dce61a139b851ff756604e2f2ba373aceda4bcfc3"
 metafile = true
 
 [[files]]
@@ -2791,7 +2791,7 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-api.pw.toml"
-hash = "ad86b38e2fd005c6204e1bc60f561142d384cac7ff73c7fa400e3cb317a0f988"
+hash = "6f316dba664284e6878d3d3373073e893dfab418951fc727b6865e1917ae2a32"
 metafile = true
 
 [[files]]
@@ -2951,7 +2951,7 @@ metafile = true
 
 [[files]]
 file = "mods/mca-quests.pw.toml"
-hash = "a6ad8d328e3d7ba9f0a816acfeef7e31e88d54c2b58c81e5f5490b57108fb7f7"
+hash = "7064b293b7189f33ac51fafeee053a29751a62c279e3566cd5fb934b95377095"
 metafile = true
 
 [[files]]
@@ -2966,7 +2966,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "41e114961705339828823c41cf434ec1ccf958bbd2dec9498ae88d8f500f0af6"
+hash = "2a7c92a69c44781a690c26011d76b838e262fbe6972f979168c727f899a2c40c"
 metafile = true
 
 [[files]]
@@ -3156,7 +3156,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "a4d6b61389e05875c705cd983145a9283bbbe3dff51265312f70dec77a3e3763"
+hash = "1a615bad011811e545f6954aa0ca39db440e013d71ac1d26d4a6dea27aa48e3f"
 metafile = true
 
 [[files]]
@@ -3211,17 +3211,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "8062a4b543571ca0ea341ca25b8e65da3ee447a125316ba8398e9539d41f578e"
+hash = "dd945602b75e990a597fda385e5bbeefb2e02c580974d779df286be65f6a0a1d"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "c3f830995508e4d3c6603c8a2eebe65c1578f5fa8b70856f7b6f436a8b68bb3a"
+hash = "a716161a4dd3d0a6818ad797f6f4e3ee3c4908a57bd87b31094654882aa4bb93"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "9c6bae172957853bb0dbb94e45ddb1012f1571fe03581bce91bbdf6631414c19"
+hash = "6f316d52fbc40ac84d89c417675d65892c70a95818769d53668ed3b7255d3ffc"
 metafile = true
 
 [[files]]
@@ -3291,22 +3291,22 @@ metafile = true
 
 [[files]]
 file = "mods/waterframes.pw.toml"
-hash = "469f0f969b971d3a7165fd64d6bf06aa689512f39a308c7c8f10b12cb8fe9338"
+hash = "b2f3ed940e98cfa75525e20fa73742d3b6abb436cd58c9e5f8eaa8bdc469e04b"
 metafile = true
 
 [[files]]
 file = "mods/watermedia-binaries.pw.toml"
-hash = "9cd85c793f1f7a02c8e5bcc913355cacf447f5ea91b8a3ef90962ac2eeceb58b"
+hash = "a4ccff31ef64a7823469b8e72b85008eaa0e16990e800b07aefe51bbd327817e"
 metafile = true
 
 [[files]]
 file = "mods/watermedia.pw.toml"
-hash = "24615672741b0f29fc7d5aeb889b2ff1f8bc53078d200a4082eb41e549b42cdd"
+hash = "485889f0c6703d062cb8f5e242872e32a256ec7cc43d9cea4cd8fe4a15930b16"
 metafile = true
 
 [[files]]
 file = "mods/waystones.pw.toml"
-hash = "b2af637f4198d9bfee97e9b3b3ee298ac9b5d25d656188c698489d0d56f716f5"
+hash = "6c957db2b37c08f86ea3d1530858d15e788f66a66dd4b14e57988d7cacc2b885"
 metafile = true
 
 [[files]]

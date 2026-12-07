@@ -1,13 +1,13 @@
 name = "WATERMeDIA: Binaries"
-filename = "watermedia_binaries-3.0.1.jar"
+filename = "watermedia_binaries-3.0.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "f9b55e50abeb36eea847a3cb448637d621cd9979"
+hash = "351b4a0af4f304da9607ad8fa8a1421dd6047536"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9457438
+file-id = 9982052
 project-id = 1029438

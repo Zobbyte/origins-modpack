@@ -1,13 +1,13 @@
 name = "MCA: Quests"
-filename = "mcaquests-1.9.1.jar"
+filename = "mcaquests-1.9.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4f7a72fc50526d6c32cc2cb1f3b6dfe4d9a5cc4a"
+hash = "f15a60cc57e6edf19f799a3aeebe20896cc51004"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9946678
+file-id = 10068886
 project-id = 1579993
