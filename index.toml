@@ -2575,11 +2575,6 @@ hash = "8913bb244d45ff085d444bd9c0ea236ffb3414a608554766140a208ac973a5a6"
 metafile = true
 
 [[files]]
-file = "mods/createloconautics.pw.toml"
-hash = "16637e57dc2af246ba3a1ff1c2142639aa024cda15ff6f3c12fee2adf7fee679"
-metafile = true
-
-[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "1284134a268c1d328ad7f0e7e49302c8d45f4bdf93830312a5a9463b19310108"
 metafile = true
@@ -2897,6 +2892,11 @@ metafile = true
 [[files]]
 file = "mods/living-wind.pw.toml"
 hash = "a7dbcccfe54c84544a749badf32a90bbf45bdc7eba6d5442be81f35bcf79952e"
+metafile = true
+
+[[files]]
+file = "mods/loconautics.pw.toml"
+hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
 metafile = true
 
 [[files]]
