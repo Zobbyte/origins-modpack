@@ -2381,7 +2381,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "22286fa216349c0767808903a0a38662857d2adee54950a18cbf26c167a06029"
+hash = "f39fac8997716cf0752cb4ef5a7fe1e77ba174729710b93f70ca88568d340a2e"
 metafile = true
 
 [[files]]
@@ -2411,7 +2411,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "46d36e7d23106edbb3ae4c8c02c5484c36938caba81dffe0d175f9fdf1734aab"
+hash = "c535b072b3b3677d1ae4ca21d49774d712fb4098e0a032f76325102dc3a472af"
 metafile = true
 
 [[files]]
@@ -2636,7 +2636,7 @@ metafile = true
 
 [[files]]
 file = "mods/drive-by-sable.pw.toml"
-hash = "97396ce6497542310eeaba1171c606ce461bfc0b8b6bf0c22bd44a45bfed1c5c"
+hash = "21891f8974583556bc32d58c79f504d013505d6994f45e28c5897ea99b53fc1a"
 metafile = true
 
 [[files]]
@@ -2896,7 +2896,7 @@ metafile = true
 
 [[files]]
 file = "mods/living-wind.pw.toml"
-hash = "a7dbcccfe54c84544a749badf32a90bbf45bdc7eba6d5442be81f35bcf79952e"
+hash = "8459bff2b4ba24ac731598039b705cb849299fd3c0fd99d23ef58380bbe65307"
 metafile = true
 
 [[files]]
@@ -2956,7 +2956,7 @@ metafile = true
 
 [[files]]
 file = "mods/mca-quests.pw.toml"
-hash = "7064b293b7189f33ac51fafeee053a29751a62c279e3566cd5fb934b95377095"
+hash = "25a7ad6d7dca156348f29cad9d15c840bbb674ecb0f0c9954092234cb00245fc"
 metafile = true
 
 [[files]]
@@ -2971,7 +2971,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "7c6ef09ca389bff1576630e992e2b988ed405c779267ae795dc5c46773ded37e"
+hash = "785570ae6c6c813fc08ddc814679edf5aa75954df9df08eff714263e2b7e00c0"
 metafile = true
 
 [[files]]
@@ -3001,7 +3001,7 @@ metafile = true
 
 [[files]]
 file = "mods/neo-origins.pw.toml"
-hash = "f329049af70efda9984e575521e9ad247429833116e35598d234c7a2f37d15c4"
+hash = "4a5f969cbf8674737c857745e0aec5eac4987c86ad6215bc701f9d97a1a45637"
 metafile = true
 
 [[files]]
@@ -3161,7 +3161,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "e2b205abab41e803b4631c863c3f5c442321cd1db4285833d726937eb3a4b68e"
+hash = "fa449c0937e159cfce284151b67ba007768e863062dedd3a0f0578c717f48a21"
 metafile = true
 
 [[files]]
