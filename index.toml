@@ -2311,7 +2311,7 @@ metafile = true
 
 [[files]]
 file = "mods/atmospherics.pw.toml"
-hash = "f12b246fef3275920f5fb335c3c592ac9406f6ee7c3ab2b38f430dafadd461f5"
+hash = "f81d1cf941c50c62af9c82bf85dc0e464906158ba4f760fbbb4934ae7e94bac3"
 metafile = true
 
 [[files]]
@@ -2411,7 +2411,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "c535b072b3b3677d1ae4ca21d49774d712fb4098e0a032f76325102dc3a472af"
+hash = "a829cabecb817bcec143c47b4d723ac92855947a7abd011d5841eab8e51ee940"
 metafile = true
 
 [[files]]
@@ -2896,7 +2896,7 @@ metafile = true
 
 [[files]]
 file = "mods/living-wind.pw.toml"
-hash = "8459bff2b4ba24ac731598039b705cb849299fd3c0fd99d23ef58380bbe65307"
+hash = "96ec44314b4470b646227c193cf38536b2b4e710130720dc420fc31df16a5b52"
 metafile = true
 
 [[files]]
@@ -2956,12 +2956,12 @@ metafile = true
 
 [[files]]
 file = "mods/mca-quests.pw.toml"
-hash = "25a7ad6d7dca156348f29cad9d15c840bbb674ecb0f0c9954092234cb00245fc"
+hash = "e763c6330e692e4fc8b110d1c1c58c37a5f7b9734fc55fc47592e81fe0384dc0"
 metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "237613263f3573a00bb004191caabf38c73eefebb52255a497a77da9c4b906f9"
+hash = "644216c4bddce4df91f37bf58568a14cb23874b4a03271466222d81e55842fe5"
 metafile = true
 
 [[files]]
@@ -2971,7 +2971,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "785570ae6c6c813fc08ddc814679edf5aa75954df9df08eff714263e2b7e00c0"
+hash = "2006f7285f147022afff324de62d237550ed4e9747fdc4872bbc8d3821184291"
 metafile = true
 
 [[files]]
@@ -3021,7 +3021,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "7661c721e6980f062179f23b6e28c5a6354919c78bbd93d511c394dc7e20b42f"
+hash = "368a32439fea7a81c9da29f931d72b97addbd56d7e5a2e0c9056fc7fb5a207ff"
 metafile = true
 
 [[files]]
