@@ -1,13 +1,13 @@
 name = "create aeronautics：toolgun"
-filename = "create_aeronautics_toolgun-0.3.9.jar"
+filename = "create_aeronautics_toolgun-0.4.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c85b8623a4724354d4536857941ae2b1d09209cc"
+hash = "e16ea7a030769bdc9e4c692d95a0c65aaeaebe8c"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9472360
+file-id = 10359199
 project-id = 1521349
