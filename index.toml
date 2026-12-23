@@ -2411,7 +2411,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "e51ac66f6d0e8098aaeef8cbb5cf77414c40eb3f8fc3fac2f37d4f80599780db"
+hash = "dc2e094fcd4b3d6976143e9d48736a5bbaac4af679e4896e5622e1aba9145f60"
 metafile = true
 
 [[files]]
@@ -2506,7 +2506,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deco.pw.toml"
-hash = "900880f684238d2489dc6859c354abc7b145c617dbdac42e1873604632b9c831"
+hash = "dbf05446cc1965ddce3ea53094704e07d5bbfe6011f008f77d10f2240d92d494"
 metafile = true
 
 [[files]]
@@ -2781,7 +2781,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
-hash = "b60ac6a1cb0b712664cce92dce61a139b851ff756604e2f2ba373aceda4bcfc3"
+hash = "8998964b685a9f920a771eb7d2516e8ec9b8d96293527d029bb5d0be0c9e67e4"
 metafile = true
 
 [[files]]
@@ -2796,7 +2796,7 @@ metafile = true
 
 [[files]]
 file = "mods/irisshaders.pw.toml"
-hash = "25c1b1c3ab00ed1a3b00ccc24c88421aca29f7fdbbc53cefc3589a8553688923"
+hash = "bc0ed43619af3b5e453ccb36412d72aef8d066594946a927155d2fbd440e4b40"
 metafile = true
 
 [[files]]
@@ -2956,7 +2956,7 @@ metafile = true
 
 [[files]]
 file = "mods/mca-quests.pw.toml"
-hash = "b316300292c5e40665f3acfe563a7cdce7f05dd614fe36afdd70050c053543f6"
+hash = "33bd6332ee6bf3495b0d6895e7a378150249e2ba8d0c1b4d3dbcd42c0c43f21d"
 metafile = true
 
 [[files]]
@@ -2971,7 +2971,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "2006f7285f147022afff324de62d237550ed4e9747fdc4872bbc8d3821184291"
+hash = "82a50dc0948cffb71f09e5d407c84ca7f32ffadf1913dd0325b59e2e08ba090f"
 metafile = true
 
 [[files]]
@@ -3001,7 +3001,7 @@ metafile = true
 
 [[files]]
 file = "mods/neo-origins.pw.toml"
-hash = "fb1882dd99b042e6267a9f283aa22f0ace64923c9e8a2d07426c071c84e517c7"
+hash = "26953857dfc62647dea8265b450fd887395d3da93fd925945ce1731ce83b167f"
 metafile = true
 
 [[files]]
@@ -3161,7 +3161,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "fa449c0937e159cfce284151b67ba007768e863062dedd3a0f0578c717f48a21"
+hash = "64f71c41640198735f179fc07fe1fe0fd5c8c973cd5f6e1a90ce391e070669af"
 metafile = true
 
 [[files]]
@@ -3206,12 +3206,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "b2652a820301e1f47c3e6f37e217a30e9b2560f50823412ac73af7092bcd2233"
+hash = "7a30ecc75cffce478cfc5def3a8be5beb4d1cfebab075c4639f579e530e79b24"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]

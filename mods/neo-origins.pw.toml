@@ -1,13 +1,13 @@
 name = "Neo Origins"
-filename = "neoorigins-3.0.1+1.21.1.jar"
+filename = "neoorigins-3.0.2+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/RUtQ9kfe/versions/W9ZtyPEd/neoorigins-3.0.1%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/RUtQ9kfe/versions/LbVLrbrI/neoorigins-3.0.2%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "04d3cffe54f457ab1e5bd9fa498f08ab48ab0e09a19eccbfc597b790a84d5b5db2b2e281162109045a82bd250d7531bbdd2856866a1f88346756021c9fe40b90"
+hash = "c2be38ee80589bfca820daea268256bc64beb1f76b7897308212c3336d5ac29f2f98b3b9fb38cba2b2c29a47ac0cfa8f3832d12419f7c10109608a356533d6d9"
 
 [update]
 [update.modrinth]
 mod-id = "RUtQ9kfe"
-version = "W9ZtyPEd"
+version = "LbVLrbrI"
