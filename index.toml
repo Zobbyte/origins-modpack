@@ -3290,6 +3290,11 @@ hash = "67e45148dd87421b13eb1ad2b8264a73b79b97aa7c020ed33832edacb16fed16"
 metafile = true
 
 [[files]]
+file = "mods/veil.pw.toml"
+hash = "1262c6bc4b746a395c40feb9148c865dd4e64d7cab9ed6e1f6bda876a811fa91"
+metafile = true
+
+[[files]]
 file = "mods/wakes-reforged.pw.toml"
 hash = "55830f0b7775e6a79bb88becffaf3954d4fb87003113ccbd78d7a50e43ba92d3"
 metafile = true
