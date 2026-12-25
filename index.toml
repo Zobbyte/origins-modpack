@@ -2526,7 +2526,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "3ed1023f1adc6e29f8fb634a494a960b60fb3316541d9feb33002d8be657962e"
+hash = "4969aa5ca1801efd4b8cb1cd77d11143ec23b9260230185e4ba8e7ec0818fffc"
 metafile = true
 
 [[files]]
@@ -2626,7 +2626,7 @@ metafile = true
 
 [[files]]
 file = "mods/distant-horizons.pw.toml"
-hash = "f0496463aac983714bf13d963bc8d00fb2952250ea317c231db5284281d52fee"
+hash = "9048a6ba80c0d44419333119790198b16fd266090fd2146af6063195370d8276"
 metafile = true
 
 [[files]]
@@ -2901,7 +2901,7 @@ metafile = true
 
 [[files]]
 file = "mods/loconautics.pw.toml"
-hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
+hash = "113b53a939d630325f12958db4bf45e8bb15b04b508a585ec51e60a34f3ff195"
 metafile = true
 
 [[files]]
@@ -2981,7 +2981,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "aae5f33130163a15ca7fac27e56f2259ce20527aa7a0f3be323829102406953b"
+hash = "09d2df7835c5bc70fc22bb14644d45f61af6438957289a0216fd3e1deb9f911a"
 metafile = true
 
 [[files]]
@@ -3061,7 +3061,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "e4f5745a39f24ec1c240808f3d48b5cc785169d0e21b2e53957f878826379c37"
+hash = "1f619e174194612d6eedf74812beb750e51b71c8c2561f1e3db47d6c9780ea08"
 metafile = true
 
 [[files]]
@@ -3256,7 +3256,7 @@ metafile = true
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
-hash = "2bd241a4f2d4a98a63ab7be57f21eb959da3a2caafff250ff9dc6796bc84a9dd"
+hash = "a9785843faef6aa9be7b822bdaaae98efe5ccce700cbaf469bdfe22b435dead3"
 metafile = true
 
 [[files]]
