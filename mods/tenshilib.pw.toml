@@ -1,13 +1,13 @@
 name = "TenshiLib (Forge/NeoForge)"
-filename = "tenshilib-1.21.1-2.4.0-neoforge.jar"
+filename = "tenshilib-1.21.1-2.4.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "22bc010df1c86de181640fc487d2ab411745e94c"
+hash = "60b9a28abef76204d1e908749f020e94b1406598"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9690639
+file-id = 10634240
 project-id = 312040

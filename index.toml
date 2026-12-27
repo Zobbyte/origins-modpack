@@ -2971,7 +2971,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "82a50dc0948cffb71f09e5d407c84ca7f32ffadf1913dd0325b59e2e08ba090f"
+hash = "d70d4db63b3e5b48d7f6f8e25c3dec902399e9ecc48adf40ff595983c213ece2"
 metafile = true
 
 [[files]]
@@ -2981,7 +2981,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "09d2df7835c5bc70fc22bb14644d45f61af6438957289a0216fd3e1deb9f911a"
+hash = "bbb984add3539d043c608851bb6b30df5bb9cf8b58aa68a7fc051b9fe873519b"
 metafile = true
 
 [[files]]
@@ -2991,7 +2991,7 @@ metafile = true
 
 [[files]]
 file = "mods/naturalist.pw.toml"
-hash = "3203dddb4424b7f55a499831dc5517886e0061fc2c9aa7aedb908e32eeb3357b"
+hash = "d69d5af638dac1401d922c196aa3190546c0cdce2b362108b0b37f5384a7d008"
 metafile = true
 
 [[files]]
@@ -3161,7 +3161,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "64f71c41640198735f179fc07fe1fe0fd5c8c973cd5f6e1a90ce391e070669af"
+hash = "6d3869d1595e345b3445d13d6b901ab705aff521bf2bb911cff703c80e2ec3a6"
 metafile = true
 
 [[files]]
@@ -3221,12 +3221,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "e4efc28887c36a87252fe73c4cb57984fae5dd38fde442135ab6e0254de2bc25"
+hash = "fef117077d5d4b9a907f3960773bd1129822d2f2fca1b3dfe63c3ca19670bd48"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "da9afeb63e1fdb74805693192906ee08604f21aabc2eb26497b397c90d0dc5c6"
+hash = "a2734c547e9fe862fde7e2e137163db9544735644b80a67b48c11a409e49ecb0"
 metafile = true
 
 [[files]]
@@ -3271,12 +3271,12 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "a76d99edf1c66f0e3b1f9015686d704116d1564692cd226ca9f580607a90ee29"
+hash = "88f346f998dc60099d6f4ff1a719ddc2f26a9dfee5e8ec28892956263fb7e15e"
 metafile = true
 
 [[files]]
 file = "mods/tenshilib.pw.toml"
-hash = "4c0fe4a32cb12f9215dbe7239f586d7cdea31afd542dee4daf3670f713c33315"
+hash = "52ed0f33b0c777ecd395b36528ebb4d9dfb72e331bef80df3d78e496f3f2c421"
 metafile = true
 
 [[files]]
