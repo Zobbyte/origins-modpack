@@ -2521,12 +2521,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-dragons-plus.pw.toml"
-hash = "962de0c35fb8d298b70ce4026fb149c5cf0204487bc1ed22d905dde1dbebd70c"
+hash = "c61cc254a8733b8a310bcdb4109f3c4ef84ee13b550b0bcbc6b4244ecf542f06"
 metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "4969aa5ca1801efd4b8cb1cd77d11143ec23b9260230185e4ba8e7ec0818fffc"
+hash = "9a44ab779852c58feb4c282365b3d81bb2b703eb1c9ca2a784b4a8b0fff61301"
 metafile = true
 
 [[files]]
@@ -2971,7 +2971,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "d70d4db63b3e5b48d7f6f8e25c3dec902399e9ecc48adf40ff595983c213ece2"
+hash = "667a18f7cdf2cf129c60f51b4140be4c3837ab8697a97b036567bd1eca28d9e5"
 metafile = true
 
 [[files]]
@@ -3081,7 +3081,7 @@ metafile = true
 
 [[files]]
 file = "mods/rctmod.pw.toml"
-hash = "4e47b4bdd3bbaada3e417da0d12c09313e5f25310206b1cc62bc1e572a009e3a"
+hash = "33231252690d7e9d9a1503ce878432ad97935c128a9f5d7248ac68e772828725"
 metafile = true
 
 [[files]]
@@ -3161,7 +3161,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "6d3869d1595e345b3445d13d6b901ab705aff521bf2bb911cff703c80e2ec3a6"
+hash = "37762fcee0c02bbe9918df4b99df7b97be216ca7e30cbe0db02d11e3707fc709"
 metafile = true
 
 [[files]]
@@ -3271,7 +3271,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "88f346f998dc60099d6f4ff1a719ddc2f26a9dfee5e8ec28892956263fb7e15e"
+hash = "50dae73e3bd8f396e47eb3ebe95595d4dbd6aa79e7b15726fde18f643aba8ea9"
 metafile = true
 
 [[files]]
@@ -3291,7 +3291,7 @@ metafile = true
 
 [[files]]
 file = "mods/veil.pw.toml"
-hash = "7c1a3a5dcfd56ec2b111207023806bce4fb5cbe2f3c85cba34ddbf46486e11f0"
+hash = "78ec3003fb834c4f1a477bd2b5b32dad2bbab13f5ab090bfba974158d7f415fa"
 metafile = true
 
 [[files]]
