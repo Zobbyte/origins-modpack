@@ -2651,7 +2651,7 @@ metafile = true
 
 [[files]]
 file = "mods/effortless-building.pw.toml"
-hash = "f178041b025b0c1940f13f87faea1c13ea485199eed6658188e03f205837d4bd"
+hash = "1e50e9af493e61876249aed8e2740c2df7c2e892569f3c858f6427690a2e313a"
 metafile = true
 
 [[files]]
@@ -2771,7 +2771,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "87d5822fd5757378e66eb480206d9a5b20d6b26be6700afa8c2b08c5898ab80b"
+hash = "8d83baca9a1e78994bff58065e4ec2a32e83e8029a0b80b762dec1410178a914"
 metafile = true
 
 [[files]]
@@ -2826,7 +2826,7 @@ metafile = true
 
 [[files]]
 file = "mods/jewelry.pw.toml"
-hash = "0b38533a5ce115184068d015e209cbe614062fd4c38e684c5f9dad91d4bfaf7d"
+hash = "98c4dd974e83b509f739dcc5617690564971d6d8d39ea04efb5ce93dcf1145cd"
 metafile = true
 
 [[files]]
@@ -2846,7 +2846,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "562bc572ab8ffd96ed9b7b354aed4284cd99f8e2ca96d4cf905e9d7349a0f72e"
+hash = "0b110b0716a0282cc1d24fd1112f5e01d50b60ce340e8110f5fe7c2a1f6c8a0a"
 metafile = true
 
 [[files]]
@@ -2991,7 +2991,7 @@ metafile = true
 
 [[files]]
 file = "mods/naturalist.pw.toml"
-hash = "d69d5af638dac1401d922c196aa3190546c0cdce2b362108b0b37f5384a7d008"
+hash = "3fdf6a428a9a85e629d29c057389a4e57f92acf0412953c9f9426a10bff068fe"
 metafile = true
 
 [[files]]
@@ -3001,7 +3001,7 @@ metafile = true
 
 [[files]]
 file = "mods/neo-origins.pw.toml"
-hash = "26953857dfc62647dea8265b450fd887395d3da93fd925945ce1731ce83b167f"
+hash = "8d3aed9cd4af061692d236725154d882a7e4d9778cd58d90f3eae30a7ee31546"
 metafile = true
 
 [[files]]
@@ -3196,7 +3196,7 @@ metafile = true
 
 [[files]]
 file = "mods/skill-tree.pw.toml"
-hash = "2d33b4bc25887634cf00bb67c99b6cfa5f3f6dcc56044af3f606aed7d34bbb46"
+hash = "f0ca63cbd767795572890dd95664b455378434e8532c21471b6f27c51e8e39ac"
 metafile = true
 
 [[files]]
@@ -3216,12 +3216,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "db09b78d9159698100a35ab1f3f512cb9954f1bc1b387eea429ccbbf168a96e0"
+hash = "08bcdc7737c02a1cf772f81f07af81f2bf1c036272e93528a97185482b44b3bf"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "fef117077d5d4b9a907f3960773bd1129822d2f2fca1b3dfe63c3ca19670bd48"
+hash = "4e92b728606131bb5bdb993af6052baaad4c5059e0720bf11348cb7f7cd80ab8"
 metafile = true
 
 [[files]]
@@ -3256,7 +3256,7 @@ metafile = true
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
-hash = "a9785843faef6aa9be7b822bdaaae98efe5ccce700cbaf469bdfe22b435dead3"
+hash = "7229e46155e3b2c7c6e3c8c716932a95c6911d2340832a8aad5264857a4a8ba4"
 metafile = true
 
 [[files]]

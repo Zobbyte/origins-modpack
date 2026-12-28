@@ -1,13 +1,13 @@
 name = "Skill Tree (RPG Series)"
-filename = "skill_tree-neoforge-1.6.1+1.21.1.jar"
+filename = "skill_tree-neoforge-1.7.0-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6a013f49bb59efbf4c5174ed130dcdd55ba5250f"
+hash = "16b3738273744beb9b45a898c005fe89ed3ff0e2"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8982842
+file-id = 10646947
 project-id = 1311513
