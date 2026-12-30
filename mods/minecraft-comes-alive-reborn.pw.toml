@@ -1,13 +1,13 @@
 name = "MCA Reborn [Fabric/Forge]"
-filename = "mca-neoforge-7.8.7-1.21.1.jar"
+filename = "mca-neoforge-7.8.8-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "38f0c864e972679916df7f28a991eee87ef63cf8"
+hash = "484c43da0c13bd4b09805e146fc40b92e8031f74"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10684045
+file-id = 10700562
 project-id = 535291

@@ -2340,6 +2340,11 @@ hash = "3e65329703701a8af3aa71ea1093d921d8e75f1b2d74fbd08fd4e63585277913"
 metafile = true
 
 [[files]]
+file = "mods/bits-n-tracks-ce.pw.toml"
+hash = "119c8c1e38cdc052fbfb2e209f6d6c401f7814549cfb478250bd1727f2824d40"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf.pw.toml"
 hash = "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308"
 metafile = true
@@ -2411,7 +2416,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "dc2e094fcd4b3d6976143e9d48736a5bbaac4af679e4896e5622e1aba9145f60"
+hash = "7ae61e077069b046c554a83c7f9d4ef9996af7aeb2fbfd3afa8087bb63a20931"
 metafile = true
 
 [[files]]
@@ -2971,7 +2976,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "667a18f7cdf2cf129c60f51b4140be4c3837ab8697a97b036567bd1eca28d9e5"
+hash = "9abaf5cd0df015534158bc91c66bddea1b549c0c7ef3395c30fb8fb4a12871a8"
 metafile = true
 
 [[files]]
@@ -3001,7 +3006,7 @@ metafile = true
 
 [[files]]
 file = "mods/neo-origins.pw.toml"
-hash = "8d3aed9cd4af061692d236725154d882a7e4d9778cd58d90f3eae30a7ee31546"
+hash = "937658545484c06ae537df2e3a32c48a35bc8674880b8c9ced8391910e7f93b2"
 metafile = true
 
 [[files]]
@@ -3101,7 +3106,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "7f918e080d2238b4e7266db5f711003e4882f81915055f74fd8ee0a686f995b5"
+hash = "f054caefd8f7c2c90fe713417d555aacf178d0e7533dc5f5f6347747cd74de80"
 metafile = true
 
 [[files]]
@@ -3216,17 +3221,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "08bcdc7737c02a1cf772f81f07af81f2bf1c036272e93528a97185482b44b3bf"
+hash = "ed10b4130f778f7eac3672c3721bccdae662216dbccf8ce2515faadaeb37cb6b"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "4e92b728606131bb5bdb993af6052baaad4c5059e0720bf11348cb7f7cd80ab8"
+hash = "35e6c13c90cd9fd313a4067ec88bc882621952a7e3497a796d4f70836859eda3"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "a2734c547e9fe862fde7e2e137163db9544735644b80a67b48c11a409e49ecb0"
+hash = "7849d8fc5a59a95a06ec7371f730ef88f22ab4e26a4877198d8f876e09bca237"
 metafile = true
 
 [[files]]
@@ -3256,7 +3261,7 @@ metafile = true
 
 [[files]]
 file = "mods/streams-reflowing.pw.toml"
-hash = "7229e46155e3b2c7c6e3c8c716932a95c6911d2340832a8aad5264857a4a8ba4"
+hash = "31550067d5ce48e6b3ec215feadbe43c55b0c879e4b3089e734c2968df3c8d97"
 metafile = true
 
 [[files]]

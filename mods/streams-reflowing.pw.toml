@@ -1,13 +1,13 @@
 name = "Streams Reflowing"
-filename = "StreamsReflowing-1.21.1-neoforge-3.0.0-pre339.jar"
+filename = "StreamsReflowing-1.21.1-neoforge-3.0.0-pre380.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "93efb81b569fa942cb778e1a2ecbdbcc07320962"
+hash = "b35d64f7175bc268f59800ec43cf10278997277a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10665566
+file-id = 10733601
 project-id = 1581408

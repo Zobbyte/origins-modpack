@@ -1,13 +1,13 @@
 name = "Resourcify"
-filename = "Resourcify-1.21.1-neoforge-1.8.8.jar"
+filename = "Resourcify-1.21.1-neoforge-1.8.10.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "a86517c9eb64d2d55208581372f512e628d72e47"
+hash = "664a4b3f90a4bed60915a8371012f917e400f807"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10115747
+file-id = 10719340
 project-id = 870076
