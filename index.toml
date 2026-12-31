@@ -5,6 +5,10 @@ file = ".nojekyll"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "README.md"
+hash = "aec6b7e63e75c2d15b6e8033c7866ebb3a8631adf3ddb409a194ca7a9faaa62e"
+
+[[files]]
 file = "config/DistantHorizons.toml"
 hash = "7a14f83e74fac42a0ded975420a8d98eb71aa5b95a5ddb7ff93c610756c3bd1e"
 
@@ -2570,6 +2574,11 @@ hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
+file = "mods/create-split-the-atom.pw.toml"
+hash = "648c630a51e4f81154fac2e9b8c78e2045192ebdc38e9f17bcb3a5b3eb064151"
+metafile = true
+
+[[files]]
 file = "mods/create-ultimate-factory.pw.toml"
 hash = "34d808989e71221b8e01a44bc8031f20af1c94981acb0cba4669e0e58be69629"
 metafile = true
@@ -3132,6 +3141,11 @@ metafile = true
 [[files]]
 file = "mods/rogues-and-warriors.pw.toml"
 hash = "7659201d792a801153b0b846b69b31cb151839f7c136bb79318bc3fa616e191a"
+metafile = true
+
+[[files]]
+file = "mods/ruminate.pw.toml"
+hash = "3fd7f15935fca7757a1e3e9a54eb3a199800e9868b20fbb2918e1a454c05bf8c"
 metafile = true
 
 [[files]]
