@@ -1,13 +1,13 @@
 name = "Quark"
-filename = "Quark-4.1-491.jar"
+filename = "Quark-4.1-492.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8e2e6a0066ffe3202e538ae8a54cff6aa01b1ec8"
+hash = "eaf97d672a3ae1ca74a6048c8236bc2ab67fc034"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10608123
+file-id = 10750729
 project-id = 243121

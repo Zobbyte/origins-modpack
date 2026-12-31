@@ -2416,7 +2416,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "7ae61e077069b046c554a83c7f9d4ef9996af7aeb2fbfd3afa8087bb63a20931"
+hash = "87c0897ab386283bd3da4c1486abd0171cdb521f0705705eb7e2566772fdfd17"
 metafile = true
 
 [[files]]
@@ -2691,7 +2691,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight.pw.toml"
-hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
+hash = "1b5b94a9387cef090db0f828e16e8a024269f503092d50e26b4f3b7e0551e487"
 metafile = true
 
 [[files]]
@@ -2806,12 +2806,12 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "a4594b4148297d9f4a14f3c94150eb81ce380adae64e3c81305d6b6a1fab3534"
+hash = "0bc425d0e188f18b634e38a1d923a1e13f2c7016a3f78d29572063a53ab08f5a"
 metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "21edc7626adf477975c6d9736faf4ac36134afb6e2f235ea7bb3e5ccd1f52e92"
+hash = "cb1fabf5c9f6a242aad83505bf26cea135983ee1ae7d516dbf6bfe28138b9cc5"
 metafile = true
 
 [[files]]
@@ -3066,7 +3066,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "1f619e174194612d6eedf74812beb750e51b71c8c2561f1e3db47d6c9780ea08"
+hash = "546f297f0a875ba8758c30a8448937769f0df5a074db154424c29cc24e4e9fdf"
 metafile = true
 
 [[files]]
@@ -3166,7 +3166,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "37762fcee0c02bbe9918df4b99df7b97be216ca7e30cbe0db02d11e3707fc709"
+hash = "7b68bbc262ac6b0e3c01ae60cadb99cda3d5795d71181214dd0fa975ab6e2320"
 metafile = true
 
 [[files]]
