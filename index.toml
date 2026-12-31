@@ -3205,6 +3205,11 @@ hash = "f0ca63cbd767795572890dd95664b455378434e8532c21471b6f27c51e8e39ac"
 metafile = true
 
 [[files]]
+file = "mods/skillcasting.pw.toml"
+hash = "5348f24e9809ccf5b548422f92273516c148bf10310d3908b68b3889c4e12684"
+metafile = true
+
+[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "aa39c956bc3e2ab77d27d56d8ed163d50aa3d937263454084f0e256d26e06037"
 metafile = true
